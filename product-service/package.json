@@ -1,0 +1,23 @@
+{
+  "name": "product-service",
+  "version": "1.0.0",
+  "description": "Microservice de gestion des produits - E-commerce Microservices",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [
+    "microservice",
+    "products",
+    "ecommerce",
+    "docker",
+    "kubernetes"
+  ],
+  "author": "Brahim BOUTFARJOUTE",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.0",
+    "cors": "^2.8.5"
+  }
+}
